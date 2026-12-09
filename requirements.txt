@@ -1,0 +1,5 @@
+bcrypt==3.2.2
+cryptography==3.4.8
+M2Crypto==0.37.1
+pyOpenSSL==21.0.0
+pycryptodome==3.10.1

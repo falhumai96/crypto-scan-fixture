@@ -1,0 +1,1 @@
+"""Fixture package: intentionally weak crypto for scanner validation."""
